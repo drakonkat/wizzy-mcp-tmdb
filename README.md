@@ -8,6 +8,10 @@
 
 The wizzy-mcp-tmdb project is an MCP (Model Context Protocol) server implemented in JavaScript that provides tools to search and retrieve information from The Movie Database (TMDB). It allows AI clients to access movie, TV show, and person data through a standardized protocol.
 
+<a href="https://glama.ai/mcp/servers/@drakonkat/wizzy-mcp-tmdb">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@drakonkat/wizzy-mcp-tmdb/badge" alt="wizzy-mcp-tmdb MCP server" />
+</a>
+
 ## Key Features
 
 - **Search Movies**: Perform multi-search across movies, TV shows, and people using the `search_tmdb` tool.
