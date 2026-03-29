@@ -14,6 +14,10 @@ The wizzy-mcp-tmdb project is an MCP (Model Context Protocol) server implemented
 - **Get Details**: Fetch detailed information for specific items using the `get_tmdb_details` tool.
 - **Trending Content**: Retrieve trending content across all media types with the `trending_all` tool.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/drakonkat-wizzy-mcp-tmdb).
+
 ## Installation
 
 ### Prerequisites
